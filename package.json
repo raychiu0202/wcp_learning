@@ -1,0 +1,22 @@
+{
+  "name": "mcp-protocol-learner",
+  "version": "1.0.0",
+  "description": "通过简单的MCP服务器示例学习MCP协议机制",
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "setup": "./setup.sh"
+  },
+  "keywords": ["mcp", "protocol", "learning", "model-context-protocol"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
